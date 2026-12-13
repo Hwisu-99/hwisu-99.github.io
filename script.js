@@ -15,7 +15,7 @@ toggle.addEventListener('click', () => {
 syncTheme();
 // Decorative, deterministic point cloud on the three visible cube faces.
 const cloud = document.getElementById('point-cloud');
-for (let face = 0; face < 3; face++) {
+if (cloud) for (let face = 0; face < 3; face++) {
   for (let i = 1; i < 8; i++) for (let j = 1; j < 8; j++) {
     if ((i * 7 + j * 3 + face) % 5 === 0) continue;
     const u = i / 8, v = j / 8;
