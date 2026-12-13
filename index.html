@@ -1,44 +1,26 @@
-
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hwisu Na | Personal Homepage</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 800px;
-            margin: 80px auto;
-            padding: 0 24px;
-            color: #222;
-            line-height: 1.7;
-        }
-        h1 { font-size: 36px; }
-        h2 { margin-top: 40px; }
-        a { color: #2563eb; }
-    </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hwisu Na — AI graduate student at Yonsei University. Research in embodied AI, spatial reasoning, and VLA models.">
+<meta name="color-scheme" content="dark light"><title>Hwisu Na | AI Research</title>
+<script>try{const t=localStorage.getItem('hwisu-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
 </head>
 <body>
-    <h1>Hwisu Na</h1>
-    <p>Graduate Student in Artificial Intelligence<br>
-    Yonsei University, South Korea</p>
-
-    <a href="https://github.com/Hwisu-99">GitHub</a>
-
-    <hr>
-
-    <h2>About Me</h2>
-    <p>I am a graduate student at Yonsei University.
-    My research focuses on Embodied AI, Spatial Reasoning,
-    and Vision-Language-Action Models.</p>
-
-    <h2>Research Interests</h2>
-    <ul>
-        <li>Embodied AI</li>
-        <li>Spatial Reasoning</li>
-        <li>Vision-Language-Action Models</li>
-        <li>Agentic AI Security</li>
-    </ul>
-</body>
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="nav wrap"><a class="brand" href="#home">hwisu<span>.na</span></a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#cv">CV</a></nav><button id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme"><span id="theme-icon" aria-hidden="true">☀</span><span id="theme-label">Light</span></button></div></header>
+<main id="main" class="wrap">
+<section id="home" class="hero"><div><p class="eyebrow">ARTIFICIAL INTELLIGENCE RESEARCH</p><h1>Hwisu Na<span>.</span></h1><p class="role">Graduate Student in Artificial Intelligence</p><p class="muted">Yonsei University · South Korea</p><p class="accent tagline">Embodied AI / Spatial Intelligence</p><div class="links"><a class="button" href="https://github.com/Hwisu-99">GitHub ↗</a><a class="button" href="#contact">Email</a><a class="button" href="#cv">CV</a></div></div>
+<div class="hero-art" aria-hidden="true"><svg viewBox="0 0 300 250" fill="none"><defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="currentColor" opacity=".18"/></pattern></defs><rect width="300" height="250" fill="url(#dots)"/><g stroke="currentColor" opacity=".17"><path d="M20 180L150 112L280 180L150 248Z M46 166L176 234 M72 153L202 221 M98 139L228 207 M124 126L254 194 M46 194L176 126 M72 207L202 139 M98 221L228 153 M124 234L254 166"/></g><g stroke="currentColor" stroke-width="1.6"><path d="M70 65L165 20L242 65L147 110Z M70 65V160L147 205V110 M147 205L242 160V65"/><path opacity=".5" stroke-dasharray="5 5" d="M70 160L165 115L242 160 M165 20V115"/></g><g fill="currentColor"><circle cx="70" cy="65" r="4"/><circle cx="165" cy="20" r="4"/><circle cx="242" cy="65" r="4"/><circle cx="147" cy="110" r="4"/><circle cx="70" cy="160" r="4"/><circle cx="147" cy="205" r="4"/><circle cx="242" cy="160" r="4"/><circle cx="165" cy="115" r="3"/></g><g id="point-cloud" fill="currentColor"></g><g stroke="currentColor" opacity=".7"><path d="M25 215V185 M25 215H57 M25 215L10 230"/></g><g fill="currentColor" font-size="10" font-family="monospace"><text x="60" y="218">X</text><text x="22" y="180">Z</text><text x="2" y="242">Y</text></g></svg><span>SPATIAL REPRESENTATION / 3D</span></div></section>
+<section id="about"><h2><span>01.</span> About Me</h2><p>I am a graduate student in Artificial Intelligence at Yonsei University. My research explores how embodied agents perceive, understand, and interact with the physical world, with a focus on spatial reasoning and Vision-Language-Action models. I am also interested in the safety and reliability of agentic AI systems.</p></section>
+<section id="research"><h2><span>02.</span> Research Interests</h2><div class="interests"><div>Embodied AI</div><div>Spatial Reasoning</div><div>Vision-Language-Action</div><div>Agentic AI Security</div></div></section>
+<section id="projects"><h2><span>03.</span> Research Projects</h2><div class="projects">
+<article class="project"><div class="project-icon" aria-hidden="true">◇</div><div><h3>Ego-Allocentric Spatial Reasoning</h3><p>Exploring egocentric-to-allocentric transformations for spatial understanding and embodied action.</p><div class="tags"><span>3D</span><span>VLM</span><span>VLA</span></div></div></article>
+<article class="project"><div class="project-icon" aria-hidden="true">≋</div><div><h3>Wavelet-based 3D Spatial Memory</h3><p>Investigating efficient, selective updates of persistent 3D maps for embodied agents.</p><div class="tags"><span>Wavelet</span><span>Mapping</span><span>Robotics</span></div></div></article>
+<article class="project"><div class="project-icon" aria-hidden="true">⬡</div><div><h3>Agentic AI Security</h3><p>Exploring reward hacking detection, self-reporting, and the reliability of AI agents.</p><div class="tags"><span>LLM</span><span>Alignment</span><span>Safety</span></div></div></article>
+</div></section>
+<section id="cv"><h2><span>04.</span> CV</h2><p class="muted">CV is not yet available.</p></section>
+<section id="contact"><h2><span>05.</span> Contact</h2><p class="muted">Email address to be added.</p><a href="https://github.com/Hwisu-99">github.com/Hwisu-99 ↗</a></section>
+</main><footer class="wrap footer"><span>© 2026 Hwisu Na</span><span class="accent">Research · Build · Explore</span></footer>
+</body></html>
